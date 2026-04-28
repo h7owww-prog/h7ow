@@ -1,0 +1,92 @@
+[
+    {
+        "question": "The use of fine arts (music, art, drama) in Desuggestopedia is to:",
+        "options": ["Enable suggestion to reach the subconscious", "Test artistic skills", "Waste classroom time"],
+        "answer": "Enable suggestion to reach the subconscious"
+    },
+    {
+        "question": "In Desuggestopedia, how are errors handled?",
+        "options": ["Strictly corrected immediately", "Gently corrected by the teacher", "Ignored completely"],
+        "answer": "Gently corrected by the teacher"
+    },
+    {
+        "question": "A student in Desuggestopedia is encouraged to be like a:",
+        "options": ["Child", "Scientist", "Silent listener"],
+        "answer": "Child"
+    },
+    {
+        "question": "What does SARD stand for in CLLM?",
+        "options": ["Security, Attention, Retention, Discrimination", "Silent, Active, Rapid, Direct", "Simple, Advanced, Rare, Detailed"],
+        "answer": "Security, Attention, Retention, Discrimination"
+    },
+    {
+        "question": "In CLLM, what is the 'Human Computer' activity used for?",
+        "options": ["Testing typing speed", "Repeating after the teacher at student's pace", "Learning computer programming"],
+        "answer": "Repeating after the teacher at student's pace"
+    },
+    {
+        "question": "The Silent Way was developed by:",
+        "options": ["Caleb Gattegno", "James Asher", "Noam Chomsky"],
+        "answer": "Caleb Gattegno"
+    },
+    {
+        "question": "In The Silent Way, the teacher should be silent to:",
+        "options": ["Rest their voice", "Force students to produce language", "Observe student behavior only"],
+        "answer": "Force students to produce language"
+    },
+    {
+        "question": "Fidel charts are used in which method?",
+        "options": ["The Silent Way", "TPR", "CLT"],
+        "answer": "The Silent Way"
+    },
+    {
+        "question": "Total Physical Response (TPR) was developed by:",
+        "options": ["James Asher", "Charles Curran", "George Lozanov"],
+        "answer": "James Asher"
+    },
+    {
+        "question": "TPR is most useful for which level of learners?",
+        "options": ["Beginners", "Advanced", "Professional"],
+        "answer": "Beginners"
+    },
+    {
+        "question": "The focus of CLT (Communicative Language Teaching) is on:",
+        "options": ["Grammar accuracy", "Meaning and communication", "Translation to L1"],
+        "answer": "Meaning and communication"
+    },
+    {
+        "question": "Authentic materials used in CLT include:",
+        "options": ["Newspapers and menus", "Grammar textbooks", "Dictionary lists"],
+        "answer": "Newspapers and menus"
+    },
+    {
+        "question": "Content-Based Instruction (CBI) focuses on:",
+        "options": ["Language rules only", "Teaching through academic subjects", "Music and arts"],
+        "answer": "Teaching through academic subjects"
+    },
+    {
+        "question": "The 'Passive Concert' in Desuggestopedia uses Baroque music.",
+        "options": ["True", "False"],
+        "answer": "True"
+    },
+    {
+        "question": "The teacher in TPR is a director of student behavior.",
+        "options": ["True", "False"],
+        "answer": "True"
+    },
+    {
+        "question": "CLT aims for linguistic competence only.",
+        "options": ["True", "False"],
+        "answer": "False"
+    },
+    {
+        "question": "In CLLM, students are seen as 'Whole Persons'.",
+        "options": ["True", "False"],
+        "answer": "True"
+    },
+    {
+        "question": "Infant language learning is a foundation for TPR.",
+        "options": ["True", "False"],
+        "answer": "True"
+    }
+]
