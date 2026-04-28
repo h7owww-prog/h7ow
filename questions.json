@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "question": "What does 'Peripheral Learning' refer to?",
+        "options": ["Posters on walls", "Outside activities", "Classmates only"],
+        "answer": "Posters on walls"
+    },
+    {
+        "id": 2,
+        "question": "Desuggestopedia is a method of teaching.",
+        "options": ["True", "False"],
+        "answer": "True"
+    }
+]

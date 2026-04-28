@@ -1,0 +1,96 @@
+/* تنسيقات عامة لتشبه تطبيقات الموبايل */
+body {
+    background-color: #121212; /* خلفية غامقة مثل الصورة */
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+    margin: 0;
+}
+
+.quiz-app {
+    width: 90%;
+    max-width: 400px;
+}
+
+/* البارت العلوي والعدادات */
+.header-stats {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.stat-item {
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.correct-count { background-color: #1b4332; color: #52b788; }
+.wrong-count { background-color: #431b1b; color: #e74c3c; }
+
+.progress-info {
+    flex-grow: 1;
+    text-align: right;
+    color: #bbb;
+}
+
+/* منطقة السؤال */
+.question-section h2 {
+    font-size: 1.4rem;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+/* تصميم الأزرار (الاختيارات) */
+.options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.option-btn {
+    background-color: #1e1e1e;
+    border: none;
+    color: #e0e0e0;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: right;
+    font-size: 1.1rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    transition: 0.3s;
+}
+
+/* إضافة الحرف قبل النص (أ، ب، ج) */
+.option-btn::before {
+    content: attr(data-prefix);
+    margin-left: 15px;
+    color: #888;
+}
+
+/* ألوان الحالة (الصح والخطأ) */
+.option-btn.correct {
+    background-color: #2d5a27 !important;
+    color: white;
+}
+
+.option-btn.wrong {
+    background-color: #7a2828 !important;
+    color: white;
+}
+
+.next-button {
+    margin-top: 30px;
+    width: 100%;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    background-color: #3498db;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
